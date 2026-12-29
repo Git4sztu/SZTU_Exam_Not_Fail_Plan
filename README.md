@@ -1,7 +1,12 @@
 # SZTU共享不挂科计划
 
+[![GitHub Stars](https://img.shields.io/github/stars/Git4sztu/SZTU_Exam_Not_Fail_Plan?style=social)](https://github.com/Git4sztu/SZTU_Exam_Not_Fail_Plan/stargazers)
+
 ## License
-**CC BY-NC 4.0**
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)
+
+**[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)** · [Full license](./LICENSE)
 
 ## 写在前面
 
@@ -43,8 +48,19 @@ eg：IB00065算法设计与分析/2024-2025-1/期末真题
 
 具体方法自学
 
+## 版权与使用声明
 
+本仓库中有权授权的内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) 协议进行许可。
 
-# Stargazers over time
+在遵守许可协议的前提下，允许出于**非商业目的**进行学习、分享、修改和再创作。
 
-   [![Stargazers over time](https://starchart.cc/Git4sztu/SZTU_Exam_Not_Fail_Plan.svg?variant=adaptive)](https://starchart.cc/Git4sztu/SZTU_Exam_Not_Fail_Plan)
+**未经相关著作权人另行授权，禁止将本仓库中受版权保护的内容用于商业用途**，包括但不限于：
+
+- 将复习资料整理、打包后出售；
+- 将复习资料加工为付费题库、软件、小程序或网站；
+- 将复习资料用于付费课程、会员服务或其他商业产品；
+- 通过 AI、OCR 等技术对资料进行加工后用于商业用途。
+
+## Star 增长曲线
+
+[![Star History](https://api.star-history.com/svg?repos=Git4sztu/SZTU_Exam_Not_Fail_Plan&type=Date)](https://www.star-history.com/#Git4sztu/SZTU_Exam_Not_Fail_Plan&Date)
